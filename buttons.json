@@ -1,2 +1,20 @@
-429: Too Many Requests
-For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+{
+  "client.dll": {
+    "attack": 29254560,
+    "attack2": 29254704,
+    "back": 29255280,
+    "duck": 29256000,
+    "forward": 29255136,
+    "jump": 29255856,
+    "left": 29255424,
+    "lookatweapon": 31694960,
+    "reload": 29254416,
+    "right": 29255568,
+    "showscores": 31694672,
+    "sprint": 29254272,
+    "turnleft": 29254848,
+    "turnright": 29254992,
+    "use": 29255712,
+    "zoom": 31694816
+  }
+}
